@@ -1,0 +1,47 @@
+# --- Secrets ---
+.env
+backend/.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+pip-log.txt
+
+# --- Node (only relevant if tests/ dependencies are installed locally) ---
+node_modules/
+npm-debug.log*
+
+# --- Frontend build/runtime artifacts (none expected — plain static files —
+# but kept as a safeguard if a bundler is ever introduced) ---
+frontend/dist/
+frontend/.cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log
+/tmp/
+
+# --- Docker ---
+docker-compose.override.yml

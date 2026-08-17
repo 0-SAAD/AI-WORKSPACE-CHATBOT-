@@ -1,0 +1,19 @@
+{
+  "name": "ai-workspace",
+  "version": "1.0.0",
+  "description": "A unified interface for interacting with AI models.",
+  "main": "frontend/js/app.js",
+  "scripts": {
+    "start": "python -m http.server 5500 --directory frontend",
+    "backend": "cd backend && uvicorn main:app --reload --port 8000",
+    "test:xss": "node tests/xss_sanitization_test.js"
+  },
+  "dependencies": {
+    "dompurify": "^3.1.6",
+    "jsdom": "^24.1.1",
+    "marked": "^14.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.0"
+  }
+}
